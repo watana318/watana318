@@ -14,8 +14,9 @@ Here are some ideas to get you started:
 -->
 
 # Kentaro WATANABE :duck:
-- Software Engineer minarai
+- Software Engineer
 
 # Interest
 - C++
 - Web service
+- Security
