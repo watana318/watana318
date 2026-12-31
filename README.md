@@ -15,6 +15,7 @@ Here are some ideas to get you started:
 
 # Kentaro WATANABE :duck:
 - Software Engineer
+- [Blog](https://watana318.github.io/blog/)
 
 # Interest
 - C++
